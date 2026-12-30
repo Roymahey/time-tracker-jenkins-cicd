@@ -11,7 +11,7 @@ Developer ➔ GitHub (Webhook) ➔ Jenkins CI Server (AWS EC2) ➔ Apache Maven 
 
 Tech Stack
 
-• Cloud Infrastructure: AWS EC2 (Linux), Security Groups, IAM
+• Cloud Infrastructure: AWS EC2 (Linux), Security Groups,IAM
 • Version Control: Git, GitHub (Webhooks)
 • CI/CD Automation: Jenkins
 • Build Tool: Apache Maven
